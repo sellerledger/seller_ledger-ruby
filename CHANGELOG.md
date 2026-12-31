@@ -1,3 +1,7 @@
+## [1.6.0] - 2026-06-08
+
+- Sales tax: calculate sales tax for an order
+
 ## [1.2.0] - 2024-06-26
 
 - Raise if required parameters are nil or blank

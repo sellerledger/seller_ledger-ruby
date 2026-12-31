@@ -3,7 +3,7 @@
 module SellerLedger
   MAJOR = 1
 
-  MINOR = 5
+  MINOR = 6
 
   PATCH = 0
 

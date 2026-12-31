@@ -9,6 +9,7 @@ require "seller_ledger/client/connections"
 require "seller_ledger/client/connection_transactions"
 require "seller_ledger/client/inventory"
 require "seller_ledger/client/mileage_transactions"
+require "seller_ledger/client/sales_tax"
 require "seller_ledger/client/transactions"
 
 module SellerLedger
@@ -20,6 +21,7 @@ module SellerLedger
     include SellerLedger::Client::ConnectionTransactions
     include SellerLedger::Client::Inventory
     include SellerLedger::Client::MileageTransactions
+    include SellerLedger::Client::SalesTax
     include SellerLedger::Client::Transactions
 
     def initialize(token:, url: "https://api.sellerledger.com")
