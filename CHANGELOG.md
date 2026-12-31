@@ -1,6 +1,9 @@
-## [1.6.0] - 2026-06-08
+## [1.6.0] - Unreleased
 
-- Sales tax: calculate sales tax for an order
+- Payments and their refunds: list, get, create, update and delete
+- Payouts: list, get, create, update and delete
+- Sales tax: calculate sales tax for an order, nexus, and reports with their jurisdictions and periods
+- Revoke the API key
 
 ## [1.2.0] - 2024-06-26
 
